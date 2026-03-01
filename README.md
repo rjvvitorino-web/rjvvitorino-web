@@ -2,7 +2,7 @@
 
 **Digital Transformation & Knowledge Engineering Researcher | Public Administration | ISCTE-IUL**
 
-Lisbon, Portugal · [LinkedIn](https://www.linkedin.com/in/rui-jv-vitorino/) · PhD Candidate, Information Science and Technology
+Lisbon, Portugal · [LinkedIn](https://www.linkedin.com/in/rui-jv-vitorino/) · [Portfolio](https://rjvvitorino-web.github.io) · PhD Candidate, Information Science and Technology
 
 ---
 
@@ -70,4 +70,3 @@ If you are visiting from LinkedIn and would like to explore the full scope of an
 ---
 
 *PhD Candidate · Information Science and Technology · ISCTE-IUL · 2025–2029*
-
